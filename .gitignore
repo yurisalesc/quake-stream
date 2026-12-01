@@ -1,0 +1,19 @@
+# Binários Go
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Artefatos de teste e cobertura
+*.test
+*.out
+
+# Variáveis locais
+.env
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
