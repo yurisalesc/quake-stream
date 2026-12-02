@@ -17,3 +17,7 @@ bin/
 .vscode/
 .idea/
 .DS_Store
+
+# Bancos SQLite locais
+data/*.db
+data/*.db-*
