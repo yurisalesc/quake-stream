@@ -23,7 +23,7 @@ func (f feature) toEarthquake() (domain.Earthquake, error) {
 
 	return domain.Earthquake{
 		USGSID:      f.ID,
-		OcurredAt:   time.UnixMilli(f.Properties.TimeMS),
+		OccurredAt:  time.UnixMilli(f.Properties.TimeMS),
 		UpdatedAt:   time.UnixMilli(f.Properties.UpdatedMS),
 		Magnitude:   f.Properties.Magnitude,
 		Place:       f.Properties.Place,

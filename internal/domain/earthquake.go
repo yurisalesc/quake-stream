@@ -4,7 +4,7 @@ import "time"
 
 type Earthquake struct {
 	USGSID      string
-	OcurredAt   time.Time
+	OccurredAt  time.Time
 	UpdatedAt   time.Time
 	Magnitude   float64
 	Place       string

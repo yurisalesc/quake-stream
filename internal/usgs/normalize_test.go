@@ -32,8 +32,8 @@ func TestFeatureToEarthquake(t *testing.T) {
 		t.Errorf("USGSID: got %s, want %s", got.USGSID, input.ID)
 	}
 
-	if !got.OcurredAt.Equal(time.UnixMilli(input.Properties.TimeMS)) {
-		t.Errorf("OcurredAt: got %v, want %v", got.OcurredAt, time.UnixMilli(input.Properties.TimeMS))
+	if !got.OccurredAt.Equal(time.UnixMilli(input.Properties.TimeMS)) {
+		t.Errorf("OccurredAt: got %v, want %v", got.OccurredAt, time.UnixMilli(input.Properties.TimeMS))
 	}
 
 	if got.UpdatedAt != time.UnixMilli(input.Properties.UpdatedMS) {
