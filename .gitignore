@@ -21,3 +21,5 @@ bin/
 # Bancos SQLite locais
 data/*.db
 data/*.db-*
+/quakestream.db
+/quakestream.db-*
